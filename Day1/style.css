@@ -1,0 +1,27 @@
+.header{
+    background-color: black;
+    color: white;
+}
+.container{
+    display: flex;
+}
+.content{
+    padding: 20px;
+    flex:1;
+}
+p,ul{
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  border-right: 2px solid #000;
+  padding: 20px;
+}
+ h2 {
+  margin-bottom: 20px;
+}
+.sidebar ul li a{
+    text-decoration:none;
+}
